@@ -1,6 +1,6 @@
 # taskcat ci config version v2
 #  Python Versions
-#  Python: 3.7
+#  Python: 3.12, 3.13
 #
 #  Create development builds (Triggered by commit to develop branch)
 #  - Builds pypi package to https://test.pypi.org/project/taskcat/
@@ -14,8 +14,8 @@ branches:
   - main
 
 python:
-  - "3.7.2"
-  - "3.8"
+  - "3.12"
+  - "3.13"
 before_install:
   - pip install -r travis-specific-requirements.txt
   - pip install -r dev-requirements.txt
